@@ -1,0 +1,86 @@
+/* 1. Reset básico para tirar margens padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Estilo do fundo da página (Centraliza tudo na tela) */
+body {
+  background-color: #0f172a; /* Azul escuro quase preto */
+  color: #f8fafc; /* Texto branco fosco */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 3. Caixa principal do nosso contador */
+.container {
+  background-color: #1e293b; /* Fundo cinza-azulada mais claro */
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* 4. Título */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #38bdf8; /* Azul ciano moderno */
+}
+
+/* 5. Caixa que segura os botões lado a lado */
+.botoes-wrapper {
+  display: flex;
+  gap: 12px; /* Espaço entre os botões */
+  justify-content: center;
+}
+
+/* 6. Estilo base para AMBOS os botões */
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease; /* Animação suave ao passar o mouse */
+}
+
+/* 7. Estilo exclusivo do Botão de Contar */
+#meuBotao {
+  background-color: #6366f1; /* Roxo Indigo */
+  color: white;
+  flex: 2; /* Deixa este botão um pouco mais largo */
+}
+
+#meuBotao:hover {
+  background-color: #4f46e5; /* Roxo mais escuro ao passar o mouse */
+  transform: translateY(-2px); /* Efeito de flutuar levemente */
+}
+
+#meuBotao:active {
+  transform: translateY(0); /* Volta ao normal ao clicar */
+}
+
+/* 8. Estilo exclusivo do Botão de Zerar */
+#botaoZerar {
+  background-color: #ef4444; /* Vermelho/Coral */
+  color: white;
+  flex: 1;
+}
+
+#botaoZerar:hover {
+  background-color: #dc2626; /* Vermelho mais escuro */
+  transform: translateY(-2px);
+}
+
+#botaoZerar:active {
+  transform: translateY(0);
+}
